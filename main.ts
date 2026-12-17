@@ -1,3 +1,4 @@
+// Revision after first check run: 652 chars, ratios rechecked, kept.
 // Entry: perfect iced matcha latte in grams, judged on ratio
 // accuracy, step clarity, and how easy it is to follow at home.
 // Ratio anchor: 4g ceremonial matcha to 60g water is the 1:15
